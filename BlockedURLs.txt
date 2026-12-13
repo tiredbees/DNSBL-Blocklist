@@ -1,31 +1,33 @@
-analyticsengine.s3.amazonaws.com
-analytics.s3.amazonaws.com
-adservice.google.com
-afs.googlesyndication.com
-mediavisor.doubleclick.net
-ads30.adcolony.com
-events3alt.adcolony.com
-static.media.net
-ads.pinterest.com
-ads-api.tiktok.com
-ads-sg.tiktok.com
-ads.tiktok.com
-business-api.tiktok.com
-log.byteoversea.com
-appmetrica.yandex.ru
-metrika.yandex.ru
-udcm.yahoo.com
-log.fc.yahoo.com
-adtech.yahooinc.com
-gemini.yahoo.com
-log.fc.yahoo.com
-webview.unityads.unity3d.com
-adserver.unityads.unity3d.com
-api-adservices.apple.com
-samsung-com.112.2o7.net
-metrics2.data.hicloud.com
-metrics.data.hicloud.com
-upbeatbut.com
-.upbeatbut.com
-strongcork.com
-.strongcork.com
+127.0.0.1 analyticsengine.s3.amazonaws.com
+127.0.0.1 analytics.s3.amazonaws.com
+127.0.0.1 adservice.google.com
+127.0.0.1 afs.googlesyndication.com
+127.0.0.1 mediavisor.doubleclick.net
+127.0.0.1 ads30.adcolony.com
+127.0.0.1 events3alt.adcolony.com
+127.0.0.1 static.media.net
+127.0.0.1 ads.pinterest.com
+127.0.0.1 ads-api.tiktok.com
+127.0.0.1 ads-sg.tiktok.com
+127.0.0.1 ads.tiktok.com
+127.0.0.1 business-api.tiktok.com
+127.0.0.1 log.byteoversea.com
+127.0.0.1 appmetrica.yandex.ru
+127.0.0.1 metrika.yandex.ru
+127.0.0.1 udcm.yahoo.com
+127.0.0.1 log.fc.yahoo.com
+127.0.0.1 adtech.yahooinc.com
+127.0.0.1 gemini.yahoo.com
+127.0.0.1 log.fc.yahoo.com
+127.0.0.1 webview.unityads.unity3d.com
+127.0.0.1 adserver.unityads.unity3d.com
+127.0.0.1 api-adservices.apple.com
+127.0.0.1 samsung-com.112.2o7.net
+127.0.0.1 metrics2.data.hicloud.com
+127.0.0.1 metrics.data.hicloud.com
+127.0.0.1 upbeatbut.com
+127.0.0.1 .upbeatbut.com
+127.0.0.1 strongcork.com
+127.0.0.1 .strongcork.com
+127.0.0.1 .freestar.com
+127.0.0.1 freestar.com

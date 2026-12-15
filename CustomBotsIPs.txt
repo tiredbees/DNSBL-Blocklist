@@ -82,3 +82,4 @@
 185.8.107.0/24 # UAB Cherry Servers
 158.101.0.0/16 # Oracle Public Cloud
 141.145.0.0/16
+159.65.17.0/24 # DigitalOcean cloudwaysapps
